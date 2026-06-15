@@ -1,0 +1,263 @@
+.hero {
+  color: white;
+}
+.light-background {
+  --background-color: #F5EBE0;
+  --surface-color: #ffffff;
+}
+.dark-background {
+  --background-color: #060606;
+  --default-color: #ffffff;
+  --heading-color: #ffffff;
+  --surface-color: #252525;
+  --contrast-color: #ffffff;
+}
+body {
+  color: var(--default-color);
+  background-color: var(--background-color);
+  font-family: var(--default-font);
+}
+
+a {
+  color: var(--accent-color);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: color-mix(in srgb, var(--accent-color), transparent 25%);
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--heading-color);
+  font-family: var(--heading-font);
+}
+
+/* Custom CSS Extensions for Premium Aesthetics */
+
+/* 1. Glassmorphic Navigation Bar */
+.navbar {
+  background: #F5EBE0 !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border-bottom: 1px solid rgba(139, 107, 74, 0.15);
+  padding: 12px 0 !important;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.navbar:hover {
+  background: #E8DDD2 !important;
+}
+
+.navbar .navbar-brand {
+  color: var(--accent-color) !important;
+  transition: opacity 0.3s ease;
+}
+
+.navbar .navbar-brand:hover {
+  opacity: 0.8;
+}
+
+.navbar .nav-link {
+  color: var(--default-color) !important;
+  font-family: var(--nav-font);
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  position: relative;
+  transition: color 0.3s ease !important;
+}
+
+.navbar .nav-link:hover {
+  color: var(--accent-color) !important;
+}
+
+.navbar .nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: var(--accent-color);
+  transition: width 0.3s ease;
+}
+
+.navbar .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar .navbar-toggler {
+  border-color: rgba(139, 107, 74, 0.3) !important;
+}
+
+.navbar .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28139, 107, 74, 0.95%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+/* 2. Premium Card Styles & 3D Lift */
+.card, .resume-card, .service-item, .certification-card {
+  border-radius: 16px !important;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), 
+              box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1), 
+              border-color 0.4s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  background-color: var(--surface-color) !important;
+}
+
+.card:hover, .service-item:hover, .certification-card:hover {
+  transform: translateY(-8px) scale(1.01) !important;
+  box-shadow: 0 20px 40px rgba(139, 107, 74, 0.12) !important;
+  border-color: rgba(139, 107, 74, 0.3) !important;
+}
+
+/* 3. Tech and Service Icon Micro-animations */
+.tech-icon, .service-icon, .cert-icon {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.3s ease, color 0.3s ease !important;
+}
+
+.card:hover .tech-icon, 
+.service-item:hover .service-icon {
+  transform: scale(1.18) rotate(5deg) !important;
+}
+
+/* 4. Elegant Hero Layout & Light Theme Integration */
+.hero {
+  position: relative;
+}
+
+.hero::before, .hero:before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  background: transparent !important;
+  z-index: 1 !important;
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.hero h2 {
+  font-family: var(--heading-font);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  color: #2c3e50 !important;
+  background: none !important;
+  -webkit-text-fill-color: initial !important;
+  text-shadow: none !important;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #374151 !important;
+  font-weight: 500 !important;
+  font-size: 1.6rem;
+  letter-spacing: 0.5px;
+}
+
+.hero p span {
+  color: var(--accent-color) !important;
+  border-bottom: 3px solid var(--accent-color) !important;
+  font-weight: 600;
+}
+
+.hero .social-links a {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  background: rgba(139, 107, 74, 0.08) !important;
+  border: 1px solid rgba(139, 107, 74, 0.18) !important;
+  color: var(--accent-color) !important;
+  border-radius: 50%;
+  margin: 0 10px;
+  font-size: 1.25rem;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.hero .social-links a:hover {
+  background: var(--accent-color) !important;
+  color: var(--accent-contrast) !important;
+  border-color: var(--accent-color) !important;
+  transform: translateY(-4px) scale(1.1) !important;
+  box-shadow: 0 8px 20px rgba(139, 107, 74, 0.4) !important;
+}
+
+/* Scroll down mouse indicator */
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 24px;
+  height: 40px;
+  border: 2px solid rgba(139, 107, 74, 0.6) !important;
+  border-radius: 12px;
+  z-index: 2;
+  animation: scrollPulse 2s infinite;
+}
+
+@keyframes scrollPulse {
+  0% { transform: translate(-50%, 0); opacity: 0.8; }
+  50% { transform: translate(-50%, 8px); opacity: 0.3; }
+  100% { transform: translate(-50%, 0); opacity: 0.8; }
+}
+
+/* 5. Contact Form Fields & Glow State */
+.contact .php-email-form input[type=text],
+.contact .php-email-form input[type=email],
+.contact .php-email-form textarea {
+  border-radius: 8px !important;
+  border: 1px solid rgba(139, 107, 74, 0.25) !important;
+  padding: 12px 16px !important;
+  background-color: rgba(255, 255, 255, 0.8) !important;
+  transition: all 0.3s ease !important;
+}
+
+.contact .php-email-form input[type=text]:focus,
+.contact .php-email-form input[type=email]:focus,
+.contact .php-email-form textarea:focus {
+  background-color: #ffffff !important;
+  border-color: var(--accent-color) !important;
+  box-shadow: 0 0 0 4px rgba(139, 107, 74, 0.15) !important;
+}
+
+.contact .php-email-form button[type=submit] {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  padding: 12px 35px !important;
+  box-shadow: 0 4px 15px rgba(139, 107, 74, 0.2) !important;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.contact .php-email-form button[type=submit]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(139, 107, 74, 0.35) !important;
+}
+
+/* 6. Section Titles Decoration */
+.section-title h2 {
+  font-family: var(--heading-font);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* 7. Skills Visual Fixes & Styles */
+.skills .progress-bar-wrap {
+  border-radius: 5px;
+  background-color: rgba(0, 0, 0, 0.05) !important;
+  overflow: hidden;
+}
+
+.skills .progress-bar {
+  border-radius: 5px;
+  background: linear-gradient(90deg, var(--accent-color) 0%, #a48463 100%) !important;
+}

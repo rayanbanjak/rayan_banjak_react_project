@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/static/css/main.84c3194c.css",
-    "main.js": "/static/js/main.3c483dbe.js",
-    "static/media/background_image.png": "/static/media/background_image.771d5c25cdcc3ed4bd69.png",
-    "static/media/bootstrap-icons.woff?": "/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
-    "static/media/bootstrap-icons.woff2?": "/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
-    "index.html": "/index.html",
-    "main.84c3194c.css.map": "/static/css/main.84c3194c.css.map",
-    "main.3c483dbe.js.map": "/static/js/main.3c483dbe.js.map"
+    "main.css": "/rayan_banjak_react_project/static/css/main.d3ab4d85.css",
+    "main.js": "/rayan_banjak_react_project/static/js/main.56c4e52e.js",
+    "static/media/background_image.png": "/rayan_banjak_react_project/static/media/background_image.771d5c25cdcc3ed4bd69.png",
+    "static/media/bootstrap-icons.woff?": "/rayan_banjak_react_project/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/rayan_banjak_react_project/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "index.html": "/rayan_banjak_react_project/index.html",
+    "main.d3ab4d85.css.map": "/rayan_banjak_react_project/static/css/main.d3ab4d85.css.map",
+    "main.56c4e52e.js.map": "/rayan_banjak_react_project/static/js/main.56c4e52e.js.map"
   },
   "entrypoints": [
-    "static/css/main.84c3194c.css",
-    "static/js/main.3c483dbe.js"
+    "static/css/main.d3ab4d85.css",
+    "static/js/main.56c4e52e.js"
   ]
 }
